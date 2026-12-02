@@ -48,19 +48,15 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        // Create a mutable bitmap
         Bitmap bg = Bitmap.createBitmap(720, 1280, Bitmap.Config.ARGB_8888);
 
-        // Get ImageView
         ImageView imageView = findViewById(R.id.imageView1);
 
-        // Create canvas and draw on bitmap
         Canvas canvas = new Canvas(bg);
         Paint paint = new Paint();
         paint.setColor(Color.DKGRAY);
         paint.setTextSize(50);
 
-        // Draw shapes and text
         canvas.drawText("Circle", 120, 150, paint);
         canvas.drawCircle(200, 350, 150, paint);
 
@@ -73,7 +69,6 @@ public class MainActivity extends AppCompatActivity {
         canvas.drawText("Line", 500, 800, paint);
         canvas.drawLine(520, 850, 520, 1150, paint);
 
-        // Set the bitmap as image (not background)
         imageView.setImageBitmap(bg);
     }
 }
