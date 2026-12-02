@@ -99,6 +99,8 @@ public class MainActivity extends AppCompatActivity {
 
 <img width="1813" height="1016" alt="image" src="https://github.com/user-attachments/assets/542c428a-0a72-40a4-adb9-ae9381f9499b" />
 
+<img width="437" height="891" alt="image" src="https://github.com/user-attachments/assets/008b981e-65c4-48a2-8c9c-67710328ef4a" />
+
 
 ## RESULT
 Thus a Simple Android Application to create and design an android application that draws basic graphical primitives on the screen using Android Studio is developed and executed successfully.
